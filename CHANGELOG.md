@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/non7top/charging-sound/compare/v1.0.1...v1.0.2) (2026-12-21)
+
+
+### Dependencies
+
+* bump the gradle group across 1 directory with 3 updates ([a7ced03](https://github.com/non7top/charging-sound/commit/a7ced0347499b3c31b8a0b417e48b99579465c0e))
+
 ## [1.0.1](https://github.com/non7top/charging-sound/compare/v1.0.0...v1.0.1) (2026-11-24)
 
 
